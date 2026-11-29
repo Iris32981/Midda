@@ -1,7 +1,7 @@
 # Website Midda
 
 ## Klantwens
-[Wie is de klant en wat wil die kunnen doen?]
+Onze klant is het bedrijf Midda en hij wil meer klanten kunnen trekken door een website en dat de informatie veel overzichtelijker wordt.
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/Iris32981/Midda/issues/13)
