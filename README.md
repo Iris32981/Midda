@@ -1,23 +1,18 @@
-# Midda - Empower to act
+# [Midda]
 
-Welkom bij de repository van de **Midda** website, ontwikkeld voor het schoolvak **Informatica**.
+## Klantwens
+[Wie is de klant en wat wil die kunnen doen?]
 
-## Over het project
-Dit project is oorspronkelijk opgezet als een prototype in Google Apps Script en vervolgens omgezet naar een zelfstandige webapplicatie (HTML, CSS en JavaScript) zodat deze via **GitHub** en **GitHub Pages** gehost kan worden.
+## Hoofdissues
+- [D) Klantvraag en ontwerp](https://github.com/Iris32981/Midda/issues/13)
+- [E) Bouw en eerste tests](https://github.com/Iris32981/Midda/issues/14)
+- [I) Verbetering en hertests](https://github.com/Iris32981/Midda/issues/15)
+- [M) Uitleg en samenwerking](https://github.com/Iris32981/Midda/issues/16)
 
-De website presenteert de consultancy-diensten van Midda (Martin Kortekaas), inclusief:
-- **Homepagina**: Introductie, klantquotes, herkenbare bedrijfsuitdagingen, expertises en resultaten.
-- **Detailpagina**: Specifieke weergave per gekozen expertise (dynamisch ingeladen via JavaScript).
-- **Persoonlijk profiel**: Achtergrondinformatie, doelstellingen en passie van Martin Kortekaas.
-- **Contactpagina**: Directe contactgegevens en adresinformatie.
+## Zo gebruik je het
+1. [Waar begin je?]
+2. [Wat doe je en wat zie je daarna?]
 
-## Bestandsstructuur
-- `index.html`: De hoofdstructuur van de website waarin alle pagina-secties zijn samengebracht.
-- `style.css`: Alle vormgeving, kleuren, grid-indelingen en responsive stijlen.
-- `app.js`: De JavaScript-logica voor de navigatie tussen de verschillende pagina's (`showHome`, `showProfile`, `showDetail`, `showContact`).
-- `tests.js`: Automatische unit/DOM-tests met `console.assert()` die controleren of de paginanavigatie foutloos werkt.
-- `README.md`: Projectdocumentatie.
-
-## Gebruik & Testen
-1. Open `index.html` in een webbrowser (of bezoek de live GitHub Pages-link).
-2. Open de **Developer Tools** in je browser (`F12` of `Ctrl+Shift+I`) en ga naar het tabblad **Console** om de resultaten van `tests.js` te bekijken.
+## Code en demo
+- [Broncode](https://github.com/Iris32981/Midda)
+- [Open de demo](https://iris32981.github.io/Midda/)
