@@ -15,4 +15,4 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 
 ## Code en demo
 - [Broncode](https://github.com/Iris32981/Midda)
-- [Open de demo](https://iris32981.github.io/Midda/)
+- [Open de demo]([https://iris32981.github.io/Midda/](https://script.google.com/a/macros/fiorettileerling.nl/s/AKfycbwxxHa_EePRCxBIeFfkLjrMj3-Ph8_1CX62xcr3f4aZA3DVpI1UD72oA50DGXvboqdp3w/exec))
