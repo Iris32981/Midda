@@ -1,7 +1,7 @@
 # Website Midda
 
 ## Klantwens
-Onze klant is het bedrijf Midda en hij wil meer klanten kunnen trekken door een website en dat de informatie veel overzichtelijker wordt.
+Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geordend staat. Hij wil ook dat klanten van hem makkelijk een afspraak kunnen inplannen, dit hebben we gemaakt door een kalenderfunctie. Andere mogelijke klanten van ons zijn klanten die ook zo'n kalender willen.
 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/Iris32981/Midda/issues/13)
