@@ -10,14 +10,14 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 - [M) Uitleg en samenwerking](https://github.com/Iris32981/Midda/issues/16)
 
 ## Zo gebruik je het
-1. [Om onze kalenderfunctie te gebruiken, klik je op de demolink. Dan klik je rechtsboven op de oranje knop 'een afspraak maken'. Er komt dan een kalender op het scherm met al een paar ingeplande afspraken. Deze ingeplande afspraken duren soms nog een tijdje voor ze zijn ingeladen in de kalender, je moet dus even wachten. Daarna kan je een datum aanklikken]
-2. [Klik rechtsboven op de oranje knop 'een afspraak maken'. Er komt dan een kalender op het scherm met al een paar ingeplande afspraken. Deze ingeplande afspraken duren soms nog een tijdje voor ze zijn ingeladen in de kalender, je moet dus even wachten.]
-3. [Klik een datum aan, dan kom je een scherm te zien waar je je naam, e-mailadres, gewenst tijdstip en de reden voor afspraak kunt invullen.]
-4. [Vul de gegevens in en klik op 'Ja, afspraak maken'. Dan zie je een groene balk die zegt dat de afspraak is opgeslagen. De afspraak staat dan ook in de spreadsheet.]
+1. Om onze kalenderfunctie te gebruiken, klik je op de demolink. Dan klik je rechtsboven op de oranje knop 'een afspraak maken'. Er komt dan een kalender op het scherm met al een paar ingeplande afspraken. Deze ingeplande afspraken duren soms nog een tijdje voor ze zijn ingeladen in de kalender, je moet dus even wachten. Daarna kan je een datum aanklikken
+2. Klik rechtsboven op de oranje knop 'een afspraak maken'. Er komt dan een kalender op het scherm met al een paar ingeplande afspraken. Deze ingeplande afspraken duren soms nog een tijdje voor ze zijn ingeladen in de kalender, je moet dus even wachten.
+3. Klik een datum aan, dan kom je een scherm te zien waar je je naam, e-mailadres, gewenst tijdstip en de reden voor afspraak kunt invullen.
+4. Vul de gegevens in en klik op 'Ja, afspraak maken'. Dan zie je een groene balk die zegt dat de afspraak is opgeslagen. De afspraak staat dan ook in de spreadsheet.
 
 ## Zo kan je de code zien
-1. [Klik op de link van de broncode, dan kom je in onze spreadsheet die we ook gebruiken als database.]
-2. [Klik daarna op 'uitbreidingen' en dan op 'Apps Script'. Je ziet onze code.]
+1. Klik op de link van de broncode, dan kom je in onze spreadsheet die we ook gebruiken als database.
+2. Klik daarna op 'uitbreidingen' en dan op 'Apps Script'. Je ziet onze code.
 
 ## Code en demo
 - [Broncode](https://docs.google.com/spreadsheets/d/12DQVdHMeqBSkdJZIYdDdsVGpoEcpStMH0jgncB5YT94/edit?gid=0#gid=0)
