@@ -17,9 +17,10 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 5. Om de lastige situatie te testen, doe je hetzelfde als bij de vorige stappen, maar klik je op een dag in de kalender waar al een afspraak staat. Je ziet dan bij een tijd dat die al bezet is.
 
 ## Zo kan je de code zien
-1. Klik op de link van de broncode, dan kom je in onze spreadsheet die we ook gebruiken als database.
-2. Klik daarna op 'uitbreidingen' en dan op 'Apps Script'. Je ziet onze code.
+1. Klik op de link van de broncode, dan zie je de code.
+2. Of klik op de link van de spreadsheet en dan op 'uitbreidingen' en dan op 'Apps Script'.
 
 ## Code en demo
-- [Broncode](https://docs.google.com/spreadsheets/d/12DQVdHMeqBSkdJZIYdDdsVGpoEcpStMH0jgncB5YT94/edit?gid=0#gid=0)
+- [Broncode](https://script.google.com/u/0/home/projects/1WifGveZB2l9WFr_5iMwhscctquFkMi9AfEIxshOMwFseN0XJ1PdD6FQv/edit)
 - [Open de demo](https://script.google.com/a/macros/fiorettileerling.nl/s/AKfycbwxxHa_EePRCxBIeFfkLjrMj3-Ph8_1CX62xcr3f4aZA3DVpI1UD72oA50DGXvboqdp3w/exec)
+- [google spreadsheet](https://docs.google.com/spreadsheets/d/12DQVdHMeqBSkdJZIYdDdsVGpoEcpStMH0jgncB5YT94/edit?gid=0#gid=0)
