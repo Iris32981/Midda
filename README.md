@@ -10,7 +10,7 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 - [M) Uitleg en samenwerking](https://github.com/Iris32981/Midda/issues/16)
 
 ## Zo gebruik je het
-1. Om onze kalenderfunctie te gebruiken, klik je op de link bij 'Code en demo' en dan op 'Open de demo'. Daarna zie je de website. Dan klik je rechtsboven op de oranje knop 'een afspraak maken'. Er komt dan een kalender op het scherm met al een paar ingeplande afspraken. Deze ingeplande afspraken duren soms nog een tijdje voor ze zijn ingeladen in de kalender, je moet dus even wachten. Daarna kan je een datum aanklikken
+1. Om onze kalenderfunctie te gebruiken, klik je op de link bij 'Code en demo' en dan op 'Open de demo'. Daarna zie je de website.
 2. Klik rechtsboven op de oranje knop 'een afspraak maken'. Er komt dan een kalender op het scherm met al een paar ingeplande afspraken. Deze ingeplande afspraken duren soms nog een tijdje voor ze zijn ingeladen in de kalender, je moet dus even wachten.
 3. Klik een datum aan, dan kom je een scherm te zien waar je je naam, e-mailadres, gewenst tijdstip en de reden voor afspraak kunt invullen.
 4. Vul de gegevens in en klik op 'Ja, afspraak maken'. Dan zie je een groene balk die zegt dat de afspraak is opgeslagen. De afspraak staat dan ook in de spreadsheet.
