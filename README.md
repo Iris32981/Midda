@@ -17,7 +17,7 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 5. Om de lastige situatie te testen, doe je hetzelfde als bij de vorige stappen, maar klik je op een dag in de kalender waar al een afspraak staat. Je ziet dan bij een tijd dat die al bezet is.
 
 Hier is ook een filmpje om de stappen te laten zien:
-<video src="Screen%20recording%202026-12-08%2011.40.15%20%283%29.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/87d0c378-f7e0-4229-8944-cc1e377ca77b
 
 ## Zo kan je de code zien
 1. Klik op de link van de broncode, dan zie je de code.
