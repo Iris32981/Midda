@@ -16,6 +16,9 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 4. Vul de gegevens in en klik op 'Ja, afspraak maken'. Dan zie je een groene balk die zegt dat de afspraak is opgeslagen. De afspraak staat dan ook in de spreadsheet.
 5. Om de lastige situatie te testen, doe je hetzelfde als bij de vorige stappen, maar klik je op een dag in de kalender waar al een afspraak staat. Je ziet dan bij een tijd dat die al bezet is.
 
+Hier is ook een filmpje om de stappen te laten zien:
+
+
 ## Zo kan je de code zien
 1. Klik op de link van de broncode, dan zie je de code.
 2. Of klik op de link van de spreadsheet en dan op 'uitbreidingen' en dan op 'Apps Script'.
