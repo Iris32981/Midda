@@ -26,4 +26,10 @@ Onze klant is het bedrijf Midda en hij wil een website waar alle informatie geor
 - [Broncode](https://script.google.com/u/0/home/projects/1WifGveZB2l9WFr_5iMwhscctquFkMi9AfEIxshOMwFseN0XJ1PdD6FQv/edit)
 - [Open de demo](https://script.google.com/a/macros/fiorettileerling.nl/s/AKfycbwxxHa_EePRCxBIeFfkLjrMj3-Ph8_1CX62xcr3f4aZA3DVpI1UD72oA50DGXvboqdp3w/exec)
 - [google spreadsheet](https://docs.google.com/spreadsheets/d/12DQVdHMeqBSkdJZIYdDdsVGpoEcpStMH0jgncB5YT94/edit?gid=0#gid=0)
+
+## Bijdragers
+
+<a href="https://github.com/Iris32981/Midda/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Iris32981/Midda" />
+</a>
                         
